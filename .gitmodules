@@ -1,0 +1,6 @@
+[submodule "drivers"]
+	path = drivers
+	url = https://github.com/zhengjy926/drivers.git
+[submodule "libs"]
+	path = libs
+	url = https://github.com/zhengjy926/libs.git
